@@ -53,7 +53,8 @@ window.SAJT = {
     foto: [['./media/manikyur-krasnyj.webp', 'Маникюр'], ['./media/manikyur-molochnyj.webp', 'Маникюр'], ['./media/zal.webp', 'Зал салона'], ['./media/pricheska.webp', 'Причёска']],  // ровно 4
     masterov: 5, masterovSlovo: 'мастеров', komanda: ['маникюр и педикюр', 'колористы', 'лазер', 'брови и ресницы', 'причёски'],
     otzyvov: '', otzyvovSlovo: 'отзывов', otzyvovOtkuda: '',
-    chasy: '9:00-21:00', chasySlovo: 'ежедневно', chasovVDen: '12 ч', vyhodnye: 'без выходных', otkrytie: '9:00', zakrytie: '21:00',
+    chasy: '9:00-21:00', chasySlovo: 'ежедневно', chasovVDen: '12 ч', vyhodnye: 'без выходных', vyhodnyeDni: [],   // выходные дни числами: понедельник 1, воскресенье 7
+    otkrytie: '9:00', zakrytie: '21:00',
     doroga: '', dorogaSlovo: 'от метро', otkuda: '', skolkoIdti: ''
   },
 
